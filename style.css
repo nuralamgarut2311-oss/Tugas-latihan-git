@@ -1,0 +1,131 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+}
+
+.logo {
+    text-decoration: none;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background: deepskyblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo-title {
+    display: flex;
+    align-items: center;
+    
+}
+
+.logo {
+    width: 50px;
+    margin-left: 55px;
+
+}
+
+.home {
+    text-decoration: none;
+}
+
+.about {
+    text-decoration: none;
+}
+.contact {
+    text-decoration: none;
+}
+
+.profil {
+    display: flex;
+    padding: 20px;
+    background-color: #4f87ff;
+    margin-top: 70px;
+
+}
+
+.profil img {
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+.nama p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    
+
+
+}
+
+.kotaktengah{
+    display: flex;
+    object-fit: cover;
+}
+
+
+.kotakproduk{
+    display: flex;
+    justify-content: center;
+}
+.kotakproduk img{
+    width: 200px;
+    height: auto;
+}
+
+.produk{
+    width: 10%;
+    height: 10%;
+}
+
+.kotakproduk figure{
+    text-align: center;
+
+}
+
+.birubawah{
+    background: lightblue;
+    height: 550px;
+
+}
+.birubawah b{
+    font-size: larger;
+
+}
+
+.garis{
+    background: #4f87ff;
+    height: 20px;
+}
+
+.isi{
+    background: lightblue;
+    height: 300px;
+
+}
+
+.isi p {
+    width: 400px;
+    height: 200px;
+    overflow: scroll;
+}
+
+
+footer{
+
+    background: dodgerblue;
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+
+}
